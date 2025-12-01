@@ -1,0 +1,3 @@
+productName,size,expected
+Men's Tech Shell Full-Zip,XL,positive
+NonExisting Product, M, negative
